@@ -1,0 +1,71 @@
+name: fitness_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  supabase_flutter: ^2.12.4
+  shared_preferences: ^2.5.5
+  provider: ^6.1.5+1
+  pedometer: ^4.2.0
+  permission_handler: ^11.3.1
+  fl_chart: ^1.2.0
+  intl: ^0.20.2
+  workmanager: ^0.9.0+3
+  flutter_local_notifications: ^21.0.0
+  timezone: ^0.11.0
+  flutter_markdown: ^0.7.3+1
+  confetti: ^0.8.0
+  flutter_dotenv: ^5.2.1
+  image_picker: ^1.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/workout_bg.jpg
+    - assets/workouts/calves/calf raises start.png
+    - assets/workouts/calves/calf raises up.png
+    - assets/workouts/pushups/push up start.png
+    - assets/workouts/pushups/push up going down.png
+    - assets/workouts/pushups/push up position at lowered state.png
+    - assets/workouts/pushups/push up going up.png
+    - assets/workouts/situps/situp start.png
+    - assets/workouts/situps/situp going up.png
+    - assets/workouts/situps/situp final.png
+    - assets/workouts/squats/squat starting.png
+    - assets/workouts/squats/squat lowering.png
+    - assets/workouts/squats/squat final position.png
+    - assets/workouts/lunges/Lunge start.png
+    - assets/workouts/lunges/Lunge middle.png
+    - assets/workouts/lunges/Lunge final.png
+    - assets/workouts/plank/Plank middle.png
+    - assets/workouts/plank/Plank final.png
+    - assets/workouts/plank/Plank start.png
+    - assets/workouts/pull ups/pull up start.png
+    - assets/workouts/pull ups/pull up halfway.png
+    - assets/workouts/pull ups/pull up final.png
+    - assets/workouts/mountain_climber/mountain_climber_start.png
+    - assets/workouts/mountain_climber/mountain_climber_leg_up.png
+    - assets/privacy_policy.md
+    - assets/terms.md
+    - .env
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/app_icon.png"
